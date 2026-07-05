@@ -18,7 +18,7 @@ Battle-tested on real CTFs (Medileak, Hunter Game, Le Bruit des Bottes…) and s
 
 | Plugin | What it does |
 | :--- | :--- |
-| **[🗺️ Geo Challenges](https://github.com/degun-osint/geo_challenges)** | A new challenge type where players drop a pin on an interactive map instead of typing GPS coordinates. Perfect for GEOINT and geolocation challenges. |
+| **[🗺️ Geo Challenges](https://github.com/degun-osint/geo_challenges)** | A new challenge type where players drop a pin on an interactive map instead of typing GPS coordinates. Perfect for GEOINT and geolocation challenges. **NEW** : Use point or polygon to define the flag area |
 | **[✏️ Challatrou](https://github.com/degun-osint/CTFd-challatrou)** | A "fill in the blanks" challenge type — players complete the missing words or phrases in a text. Great for methodology, debriefs and guided reasoning. |
 | **[🧪 Beta Tester](https://github.com/degun-osint/CTFd-Beta-Tester)** | Lets admins flag certain users as beta testers so they can access challenges *before* the official start time. Test your CTF live without spoiling the leaderboard. |
 | **[⚙️ Bulk Challenge Manager](https://github.com/degun-osint/CFTd-bulk-challenge-manager)** | Bulk-edit challenges, schedule timed releases, add wrong-answer penalties & early-solver bonuses, and draw a prerequisite dependency map. The Swiss-army knife for large CTFs. |
